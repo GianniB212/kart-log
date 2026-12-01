@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kart Log</title>
+<meta name="description" content="Track days, lap times, tires and weather at Circuit de Bugey.">
+<meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Kart Log">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><div class="top-in">
+    <button class="brand" type="button" data-act="settings" aria-label="Kart Log settings">
+      <svg viewBox="68 28 324 350" aria-hidden="true">
+        <path fill="var(--ink)" d="M185 35H275C345 35 385 110 385 203C385 296 345 370 275 370H185C120 370 75 300 75 203C75 105 120 35 185 35Z"/>
+        <ellipse cx="277" cy="203" rx="58" ry="90" fill="var(--bg)"/>
+        <ellipse cx="277" cy="203" rx="43" ry="75" fill="var(--ink)"/>
+        <ellipse cx="277" cy="203" rx="22" ry="47" fill="var(--bg)"/>
+      </svg>
+      Kart Log
+    </button>
+    <div class="pb" id="pb" title="Fastest lap from 2026 onwards. 2025 is not counted."></div>
+  </div></header>
+  <main id="view"></main>
+</div>
+
+<div class="tabbar"><nav aria-label="Sections">
+  <a href="#log" id="t-log"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Log</a>
+  <a href="#tires" id="t-tires"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.2"/><path d="M12 3.5v5.3M12 15.2v5.3M3.5 12h5.3M15.2 12h5.3"/></svg>Tires</a>
+  <a href="#service" id="t-service"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c3 4 5.5 6.8 5.5 10a5.5 5.5 0 0 1-11 0c0-3.2 2.5-6 5.5-10z"/></svg>Service</a>
+  <a href="#list" id="t-list"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><path d="M8 12.3l2.8 2.8L16.2 9.2"/></svg>List</a>
+  <a href="#stats" id="t-stats"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V12M12 20V5M19 20v-5"/></svg>Stats</a>
+</nav></div>
+
+<div class="sheet-wrap" id="sheet" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="grab" aria-hidden="true"></div>
+    <div class="sheet-head"><h2 id="sheetTitle"></h2><button class="x" type="button" data-act="close" aria-label="Close">&times;</button></div>
+    <div id="sheetBody"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<datalist id="tracks"></datalist>
+<input type="file" id="importFile" accept="application/json,.json" hidden>
+
+<script src="app1.js"></script>
+<script src="app2.js"></script>
+<script src="app3.js"></script>
+<script src="app4.js"></script>
+<script src="app5.js"></script>
+</body>
+</html>
