@@ -1,7 +1,7 @@
 // Kart Log service worker: keeps the app working offline. Weather calls always go to the network.
-const VERSION = 'kartlog-v3';
+const VERSION = 'kartlog-v4';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'app.css', 'app1.js', 'app2.js', 'app3.js', 'app4.js', 'app5.js',
-  'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
+  'icons/icon-192.png', 'icons/icon.svg', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
