@@ -1,5 +1,5 @@
 // Kart Log service worker: keeps the app working offline. Weather calls always go to the network.
-const VERSION = 'kartlog-v6';
+const VERSION = 'kartlog-v7';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'app.css', 'app1.js', 'app2.js', 'app3.js', 'app4.js', 'app5.js',
   'icons/icon-192.png', 'icons/icon.svg', 'icons/touch-icon-2.png'];
 

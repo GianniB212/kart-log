@@ -24,6 +24,11 @@ body::before{display:none}
 .wrap>main{max-width:640px;margin:0 auto}
 .top{top:0}
 .tabbar{position:static;flex:none}
+/* Home-screen app on iPhone: fill the whole screen and sit the tab bar low, just above the home bar */
+@media (display-mode: standalone){
+  html,body{height:100vh}
+  .tabbar{padding-bottom:max(4px,calc(env(safe-area-inset-bottom,0px) - 18px))}
+}
 </style>
 </head>
 <body>
